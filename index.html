@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CattleMerch — The all-in-one business management platform built specifically for livestock businesses. Manage sales, expenses, invoicing, and reporting from one powerful dashboard.">
+    <meta name="keywords" content="livestock management, cattle business, ranch software, agricultural SaaS, livestock invoicing, expense tracking">
+    <title>CattleMerch Livestock Business Management Platform</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.0.3"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- NAVBAR                                       -->
+    <!-- ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="navbar-logo">
+                <img src="image-removebg-preview.png" alt="CattleMerch" style="height: 50px; width: auto; object-fit: contain;">
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#modules">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">About</a></li>
+                    <li><a href="#cta">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="/login" class="btn-login">Login</a>
+                <a href="#" class="btn-demo">
+                    <i class="ph ph-calendar-check"></i>
+                    Sign Up
+                </a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- SECTION 1 — HERO                             -->
+    <!-- ============================================ -->
+    <section class="hero" id="hero">
+        <!-- Decorative background elements -->
+        <div class="hero-bg-decoration">
+            <div class="hero-circle hero-circle-1"></div>
+            <div class="hero-circle hero-circle-2"></div>
+            <div class="hero-circle hero-circle-3"></div>
+            <div class="hero-grid-pattern"></div>
+        </div>
+
+        <div class="container hero-wrapper">
+            <div class="hero-content animate-on-scroll">
+                <div class="hero-tag">
+                    <i class="ph ph-lightning"></i>
+                    Built For Livestock Businesses
+                </div>
+                <h1>
+                    Manage Sales, Expenses, Orders & Reporting
+                    <span class="highlight">From One Powerful Platform</span>
+                </h1>
+                <p>
+                    Built specifically for livestock businesses that need better visibility into revenue, expenses, invoicing and operations.
+                </p>
+                <div class="hero-buttons">
+                    <a href="" class="btn-primary">
+                        <i class="ph ph-calendar-check"></i>
+                        Get Started
+                    </a>
+                    <a href="#pricing" class="btn-secondary">
+                        <i class="ph ph-credit-card"></i>
+                        View Pricing
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <!-- <div class="hero-stat">
+                        <span class="hero-stat-number">500+</span>
+                        <span class="hero-stat-label">Active Businesses</span>
+                    </div> -->
+                    <div class="hero-stat-divider"></div>
+                    <!-- <div class="hero-stat">
+                        <span class="hero-stat-number">$2.5B+</span>
+                        <span class="hero-stat-label">Revenue Tracked</span>
+                    </div> -->
+                    <div class="hero-stat-divider"></div>
+                    <!-- <div class="hero-stat">
+                        <span class="hero-stat-number">100%</span>
+                        <span class="hero-stat-label">Uptime</span>
+                    </div> -->
+                </div>
+            </div>
+
+            <div class="hero-mockup animate-on-scroll">
+                <div class="mockup-wrapper">
+                    <img src="image.png" alt="CattleMerch Dashboard — Revenue tracking, P&L summary, sales management" loading="eager">
+                    <div class="mockup-glow"></div>
+                </div>
+                <!-- Floating metric cards -->
+                <!-- <div class="floating-card floating-card-1">
+                    <div class="floating-card-icon green">
+                        <i class="ph-fill ph-trend-up"></i>
+                    </div>
+                    <div>
+                        <span class="floating-card-value">+24.5%</span>
+                        <span class="floating-card-label">Revenue Growth</span>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-2">
+                    <div class="floating-card-icon gold">
+                        <i class="ph-fill ph-receipt"></i>
+                    </div>
+                    <div>
+                        <span class="floating-card-value">1,284</span>
+                        <span class="floating-card-label">Invoices Sent</span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 2 — BUSINESS MODULES                 -->
+    <!-- ============================================ -->
+    <section class="modules" id="modules">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Powerful Modules</span>
+                <h2 class="section-title">Everything You Need To Run Your Business</h2>
+                <p class="section-subtitle">
+                    Specialized modules designed to streamline every aspect of your livestock operations.
+                </p>
+            </div>
+
+            <div class="modules-grid">
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon">
+                        <i class="ph-duotone ph-chart-line-up"></i>
+                    </div>
+                    <h3>Sales</h3>
+                    <p>Track every sale in real-time. Monitor revenue streams, manage customer relationships, and close deals faster with intelligent sales tools.</p>
+                    <a href="#" class="module-link">
+                        
+                    </a>
+                </div>
+
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon icon-orange">
+                        <i class="ph-duotone ph-package"></i>
+                    </div>
+                    <h3>Product Orders</h3>
+                    <p>Manage purchase orders, track shipments, and automate reordering. Full visibility from order placement to delivery.</p>
+                    <a href="#" class="module-link">
+                         
+                    </a>
+                </div>
+
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon icon-green">
+                        <i class="ph-duotone ph-wallet"></i>
+                    </div>
+                    <h3>Expense Tracking</h3>
+                    <p>Categorize and monitor every business expense. Set budgets, get alerts, and keep your costs under control with detailed breakdowns.</p>
+                    <a href="#" class="module-link">
+                 
+                    </a>
+                </div>
+
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon icon-purple">
+                       
+                    </div>
+                    <h3>Write Checks</h3>
+                    <p>Generate and manage business checks digitally. Maintain a clear audit trail with automatic recording and reconciliation.</p>
+                    <a href="#" class="module-link">
+                     
+                    </a>
+                </div>
+
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon icon-red">
+                      
+                    </div>
+                    <h3>Invoices</h3>
+                    <p>Create professional invoices in seconds. Automate reminders, track payment status, and get paid faster with online payments.</p>
+                    <a href="#" class="module-link">
+                  
+                    </a>
+                </div>
+
+                <div class="module-card animate-on-scroll stagger">
+                    <div class="module-icon icon-teal">
+                        <i class="ph-duotone ph-chart-pie-slice"></i>
+                    </div>
+                    <h3>Reports</h3>
+                    <p>Powerful P&L reports, revenue analytics, and custom dashboards. Make data-driven decisions with real-time business insights.</p>
+                    <a href="#" class="module-link">
+                     
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 3 — WHY BUSINESSES SWITCH            -->
+    <!-- ============================================ -->
+    <section class="why-switch" id="why-switch">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">The CattleMerch Advantage</span>
+                <h2 class="section-title">Why Businesses Switch To CattleMerch</h2>
+                <p class="section-subtitle">
+                    Join businesses already transforming their operations.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll stagger">
+                    <div class="stat-icon stat-icon-green">
+                        <i class="ph-duotone ph-chart-line-up"></i>
+                    </div>
+                    <div class="stat-value" data-target="100">100%</div>
+                    <div class="stat-label">Revenue Tracking</div>
+                    <p class="stat-desc">Complete visibility into every revenue stream. Track YTD, MTD, and custom date ranges in real-time.</p>
+                </div>
+
+                <div class="stat-card animate-on-scroll stagger">
+                    <div class="stat-icon stat-icon-gold">
+                        <i class="ph-duotone ph-shield-check"></i>
+                    </div>
+                    <div class="stat-value" data-target="40">40%</div>
+                    <div class="stat-label">Expense Control</div>
+                    <p class="stat-desc">Businesses reduce overhead costs by up to 40% within the first year using our expense management tools.</p>
+                </div>
+
+                <div class="stat-card animate-on-scroll stagger">
+                    <div class="stat-icon stat-icon-navy">
+                        <i class="ph-duotone ph-lightning"></i>
+                    </div>
+                    <div class="stat-value" data-target="3">3x</div>
+                    <div class="stat-label">Faster Invoicing</div>
+                    <p class="stat-desc">Generate and send invoices 3x faster than manual processes. Get paid sooner with automated reminders.</p>
+                </div>
+
+                <div class="stat-card animate-on-scroll stagger">
+                    <div class="stat-icon stat-icon-red">
+                        <i class="ph-duotone ph-users-three"></i>
+                    </div>
+                    <div class="stat-value" data-target="50">50+</div>
+                    <div class="stat-label">Multi-User Access</div>
+                    <p class="stat-desc">Add your whole team with role-based permissions. Accountants, managers, and partners — all in one place.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 4 — PRICING                          -->
+    <!-- ============================================ -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Simple Pricing</span>
+                <h2 class="section-title">Choose The Plan That Fits Your Business</h2>
+                <p class="section-subtitle">
+                    Transparent pricing with no hidden fees. Start with a demo and upgrade when you're ready.
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Demo Plan -->
+                <div class="pricing-card animate-on-scroll stagger">
+                    <div class="plan-header">
+                        <h3 class="plan-name">Demo</h3>
+                        <p class="plan-desc">Explore the platform with a guided walkthrough</p>
+                        <div class="price">
+                            <span class="amount">Free</span>
+                        </div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="ph-fill ph-check-circle"></i> Guided platform tour</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Sample dashboard access</li>
+                        <li><i class="ph-fill ph-check-circle"></i> View all modules</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Q&A with our team</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Custom needs assessment</li>
+                    </ul>
+                    <a href="#" class="btn-pricing">Get Started</a>
+                </div>
+
+                <!-- Basic Plan -->
+                <div class="pricing-card animate-on-scroll stagger">
+                    <div class="plan-header">
+                        <h3 class="plan-name">Basic</h3>
+                        <p class="plan-desc">Essential tools for growing livestock businesses</p>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">299</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="ph-fill ph-check-circle"></i> Sales management</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Product orders</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Expense tracking</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Invoice generation</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Basic reporting</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Up to 5 users</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Email support</li>
+                    </ul>
+                    <a href="#" class="btn-pricing">Get Started</a>
+                </div>
+
+                <!-- Premium+ Plan (Featured) -->
+                <div class="pricing-card featured animate-on-scroll stagger">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3 class="plan-name">Premium+</h3>
+                        <p class="plan-desc">Full-power platform for established operations</p>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">499</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="ph-fill ph-check-circle"></i> Everything in Basic</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Write checks</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Advanced P&L reports</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Custom dashboards</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Multi-partner access</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Unlimited users</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Priority support</li>
+                        <li><i class="ph-fill ph-check-circle"></i> GRIDS integration</li>
+                    </ul>
+                    <a href="#" class="btn-pricing btn-pricing-featured">Choose Premium+</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 5 — TESTIMONIALS                     -->
+    <!-- ============================================ -->
+    <!-- <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Client Stories</span>
+                <h2 class="section-title">Trusted By Livestock Businesses Nationwide</h2>
+                <p class="section-subtitle">
+                    Hear from ranch owners and livestock operators who transformed their operations with CattleMerch.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll stagger">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">
+                        "CattleMerch completely changed how we handle our finances. We went from spreadsheets and guesswork to real-time dashboards. I can see our P&L at any moment — it's been a game changer for our 2,000-head operation."
+                    </p>
+                    <div class="client">
+                        <div class="client-avatar-placeholder">
+                            <i class="ph-fill ph-user"></i>
+                        </div>
+                        <div>
+                            <div class="client-name">Robert Mitchell</div>
+                            <div class="client-role">Owner, Mitchell Ranch — Texas</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll stagger">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">
+                        "The invoicing module alone saved us 15 hours a week. We used to spend days chasing payments — now everything is automated. Our cash flow has never been healthier. Absolutely worth every penny of the Premium+ plan."
+                    </p>
+                    <div class="client">
+                        <div class="client-avatar-placeholder">
+                            <i class="ph-fill ph-user"></i>
+                        </div>
+                        <div>
+                            <div class="client-name">Sarah Thompson</div>
+                            <div class="client-role">CFO, Thompson Livestock Group — Oklahoma</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll stagger">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="quote">
+                        "We manage three separate locations and CattleMerch lets us see everything from one dashboard. The multi-user access means my foremen can log expenses on-site while I monitor from the office. Outstanding platform."
+                    </p>
+                    <div class="client">
+                        <div class="client-avatar-placeholder">
+                            <i class="ph-fill ph-user"></i>
+                        </div>
+                        <div>
+                            <div class="client-name">James Whitfield</div>
+                            <div class="client-role">Director, Whitfield Agricultural — Montana</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- ============================================ -->
+    <!-- SECTION 6 — FINAL CTA                        -->
+    <!-- ============================================ -->
+    <section class="cta" id="cta">
+        <div class="cta-bg-pattern"></div>
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Ready To Modernize Your Livestock Business?</h2>
+                <p>Join of ranch owners and livestock operators who trust CattleMerch to manage their entire operation.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-cta-primary">
+                        <i class="ph ph-calendar-check"></i>
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 7 — FOOTER                           -->
+    <!-- ============================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <img src="image-removebg-preview.png" alt="CattleMerch" style="height: 65px; width: auto; object-fit: contain;">
+                    </a>
+                    <p>The all-in-one business management platform built specifically for livestock businesses. Manage sales, expenses, orders, and reporting from one powerful dashboard.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#modules">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>
+                            <i class="ph ph-envelope"></i>
+                            <a href="mailto:support@cattlemerch.com">support@cattlemerch.com</a>
+                        </li>
+                        <li>
+                            <i class="ph ph-phone"></i>
+                            <a href="tel:+18005551234">(800) 555-1234</a>
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            <span>Montana</span>
+                        </li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CattleMerch. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
